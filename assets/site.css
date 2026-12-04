@@ -141,7 +141,7 @@ main [style*="justify-content:flex-end"]{justify-content:flex-start !important}
 .bad{border-color:#f0a8a0 !important}
 .ok{margin-top:24px;padding:18px;border-radius:14px;background:rgba(201,185,143,.07);border:1px solid rgba(201,185,143,.25)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (max-width:900px){.pk3{grid-template-columns:1fr !important}.pk3 p[style*="text-align:right"]{text-align:left !important}.two{grid-template-columns:1fr !important}.sticky{position:static !important}.svcrow{grid-template-columns:1fr !important;gap:8px !important}.svcrow span:last-child{text-align:left !important}.facts{grid-template-columns:1fr 1fr !important}.area{grid-template-columns:1fr !important;gap:6px !important}.ovl{position:static !important;padding:28px 0 0 !important;background:none !important}.dimg{aspect-ratio:4/5 !important}.areahead{display:none !important}}
+@media (max-width:900px){.two{grid-template-columns:1fr !important}.sticky{position:static !important}.svcrow{grid-template-columns:1fr !important;gap:8px !important}.svcrow span:last-child{text-align:left !important}.facts{grid-template-columns:1fr 1fr !important}.area{grid-template-columns:1fr !important;gap:6px !important}.ovl{position:static !important;padding:28px 0 0 !important;background:none !important}.dimg{aspect-ratio:4/5 !important}.areahead{display:none !important}}
 
 .cat{text-align:left;background:transparent;border:0;cursor:pointer;font:400 17px Inter,system-ui,sans-serif;padding:12px 0 12px 16px;min-height:44px;color:#8d8b88;box-shadow:inset 1px 0 0 rgba(255,255,255,.1);transition:color .2s,box-shadow .2s}
 .cat:hover{color:#f4f2ee}
@@ -478,3 +478,45 @@ a.swtile:hover img{transform:scale(1.03)}
 .swcards{grid-template-columns:1fr}
 .swtile{aspect-ratio:486/150}
 }
+
+/* ===== Pricing page ===== */
+.pricing .sec{padding:clamp(64px,7vw,104px) 0}
+.pricing .sec.tight{padding:clamp(56px,6vw,88px) 0}
+.prhead{align-items:baseline;row-gap:8px}
+.prhead .label{grid-column:1/4}
+.prhead p{grid-column:4/13;margin:0}
+.prlist{margin-top:28px;border-bottom:1px solid rgba(255,255,255,.08)}
+.prow{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,3fr);gap:24px;padding:30px 0;border-top:1px solid rgba(255,255,255,.08);align-items:start}
+.prn .t3{margin:0}
+.prtag{margin:8px 0 0;font-size:14px;color:#c9b98f;display:flex;align-items:center;gap:8px}
+.prtag::before{content:"";width:18px;height:1px;background:currentColor}
+.prlink{margin:10px 0 0;font-size:15px}
+.prd p{margin:0;max-width:40em}
+.prd .xs{margin-top:10px;line-height:1.6}
+.prp{text-align:right}
+.prc{margin:0;line-height:1;white-space:nowrap}
+.prc .amt{font-size:clamp(38px,3.4vw,48px);letter-spacing:-.01em}
+.prc .per{font-size:14px;color:#8d8b88}
+.prm{margin:8px 0 0;font-size:15px;color:#d6d3ce}
+.prnotes{margin-top:48px;row-gap:28px}
+.prnotes>div:first-child{grid-column:1/7}
+.prnotes>div:last-child{grid-column:7/13}
+.prnotes p{margin:8px 0 0;max-width:34em}
+.prcover{row-gap:32px;align-items:start}
+.prcl{grid-column:1/6}
+.prcl .t2{margin:18px 0 0;font-size:clamp(28px,3vw,40px);line-height:1.08}
+.prcov{grid-column:7/13;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;border-bottom:1px solid rgba(255,255,255,.08)}
+.prcov li{padding:18px 0;border-top:1px solid rgba(255,255,255,.08);color:#d6d3ce}
+.prcard{grid-column:7/13;position:sticky;top:104px;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:linear-gradient(#0e0e11,#0a0a0c);padding:clamp(28px,3vw,44px)}
+.prcalc{grid-column:1/10}
+.prcalc .t2{margin:0}
+.prcalcb{grid-column:10/13;margin:0;text-align:right}
+@media (max-width:900px){
+.prhead .label,.prhead p,.prnotes>div,.prcl,.prcov,.prcalc,.prcalcb,.prcard{grid-column:1/-1 !important}
+.prow{grid-template-columns:1fr auto;grid-template-areas:"n p" "d d";gap:14px 20px;padding:26px 0}
+.prn{grid-area:n}.prp{grid-area:p}.prd{grid-area:d}
+.prc .amt{font-size:34px}
+.prm{font-size:14px}
+.prcalcb{text-align:left}
+}
+@media (max-width:560px){.prcov{grid-template-columns:1fr}}
