@@ -52,24 +52,12 @@ window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimation
 window.addEventListener('resize',upd);upd();
 })();
 
-/* home showcase: pick a project to preview; the image, caption and link change together */
+/* home services: the glass object on the right follows the row you point at or tab to */
 (function(){
-var root=document.querySelector('.showcase');if(!root)return;
-var pics=[].slice.call(root.querySelectorAll('.simg picture')),btns=[].slice.call(root.querySelectorAll('.slist button'));
-var a=root.querySelector('.simg'),nm=root.querySelector('[data-o=name]'),dt=root.querySelector('[data-o=detail]'),ln=root.querySelector('[data-o=link]');
-function pick(b){
-  var i=+b.getAttribute('data-i');
-  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
-  pics.forEach(function(p){var on=+p.getAttribute('data-i')===i;p.classList.toggle('on',on);if(on){var im=p.querySelector('img');if(im.loading==='lazy')im.loading='eager'}});
-  var href=b.getAttribute('data-href'),ext=b.hasAttribute('data-ext');
-  nm.textContent=b.getAttribute('data-name');dt.textContent=b.getAttribute('data-detail');
-  ln.firstChild.nodeValue=b.getAttribute('data-link')+' ';
-  [a,ln].forEach(function(el){el.href=href;if(ext){el.target='_blank';el.rel='noopener'}else{el.removeAttribute('target');el.removeAttribute('rel')}});
-  a.setAttribute('aria-label','Open '+b.getAttribute('data-name'));
-}
-btns.forEach(function(b){b.addEventListener('click',function(){pick(b)})});
-/* warm the other previews once the section is near, so switching is instant */
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){pics.forEach(function(p){var im=p.querySelector('img');im.loading='eager'});io.disconnect()}},{rootMargin:'400px'});io.observe(root)}
+var l=document.querySelector('[data-svl]');if(!l)return;
+var rows=[].slice.call(l.querySelectorAll('.svr')),imgs=[].slice.call(document.querySelectorAll('.svstage img'));
+function pick(r){var k=r.getAttribute('data-k');rows.forEach(function(x){x.classList.toggle('on',x===r)});imgs.forEach(function(i){i.classList.toggle('on',i.getAttribute('data-k')===k)})}
+rows.forEach(function(r){r.addEventListener('mouseenter',function(){pick(r)});r.addEventListener('focus',function(){pick(r)})});
 })();
 
 /* receptionist demo: plays the exchange once when it comes into view; the finished transcript stays */
