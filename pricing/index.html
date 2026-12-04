@@ -108,8 +108,6 @@
 </ul>
 </div></section>
 
-<section class="sec rule" id="picker" aria-labelledby="bd"><div class="wrap g12" style="row-gap:40px;align-items:start"><div style="grid-column:1/6"><h2 id="bd" class="t2">Not sure which? <span class="serif">Pick what you need.</span></h2><p class="lede" style="margin-top:18px">Turn on what matters to your business and we’ll show the package and add-ons that cover it.</p><p class="sm muted" style="margin:32px 0 10px">Your package</p><div style="display:grid;gap:10px"><button type="button" class="opt" data-k="ai" aria-pressed="false"><span class="bx" aria-hidden="true"></span>AI chat, online booking and reminder texts</button><button type="button" class="opt" data-k="seo" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Show up on Google nearby</button><button type="button" class="opt" data-k="phone" aria-pressed="false"><span class="bx" aria-hidden="true"></span>AI that answers your phone</button></div><p class="sm muted" style="margin:28px 0 10px">Add-ons</p><div style="display:grid;gap:10px"><button type="button" class="opt" data-a="rev" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Ask every customer for a review</button><button type="button" class="opt" data-a="soc" aria-pressed="false"><span class="bx" aria-hidden="true"></span>Post our work on social media every week</button><button type="button" class="opt" data-a="rep" aria-pressed="false"><span class="bx" aria-hidden="true"></span>A monthly report on our competitors</button></div></div><div class="sticky prcard"><p class="muted sm" style="margin:0">Your package</p><p class="t2" style="margin-top:10px" aria-live="polite"><span data-o="pkg">Website</span></p><p style="margin:24px 0 0"><span class="serif" style="font-size:64px;line-height:1"><span data-o="setup">$500</span></span><span class="muted"> setup</span></p><p style="margin:8px 0 0;font-size:19px;font-weight:400" aria-live="polite">then <span data-o="mo">$75</span> a month</p><p class="muted sm" style="margin:22px 0 0"><span data-o="scope">One long page or up to 3 pages, 2 revision rounds, 30 min of edits a month.</span></p><ul class="adl" data-o="adds" hidden></ul><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:30px"><a class="btn" data-o="go" href="/get-started/?service=website"><span>Start with <span data-o="pkg">Website</span></span></a></div></div></div></section>
-
 <section class="sec tight rule"><div class="wrap g12" style="align-items:center;row-gap:24px">
 <div class="prcalc"><p class="t2" data-rise><span class="w"><span style="--i:0">What</span></span> <span class="w"><span style="--i:1">are</span></span> <span class="w"><span style="--i:2">missed</span></span> <span class="w"><span style="--i:3">calls</span></span> <span class="w"><span style="--i:4">costing</span></span> <span class="w"><span style="--i:5">you?</span></span></p><p class="muted" style="margin:14px 0 0">Put in your own numbers and see what answering them could be worth.</p></div>
 <p class="prcalcb"><a class="btn ghost" href="/calculator/">Open the calculator</a></p>
@@ -128,21 +126,5 @@
 </div></footer>
 </div>
 <script src="/assets/site.js" defer></script>
-<script>(function(){
-var P={web:['Website',500,75,'One long page or up to 3 pages, 2 revision rounds, 30 min of edits a month.','website'],ai:['Website + AI',1250,150,'Up to 6 pages, 3 revision rounds, 60 min of edits a month, up to 300 reminder texts a month.','ai'],seo:['Website + SEO',1450,200,'Up to 6 pages, 3 revision rounds, 60 min of edits a month, monthly SEO and competitor report.','seo'],all:['Complete',2000,350,'Up to 10 pages, 3 revision rounds, 90 min of edits a month, 300 reminder texts and 200 AI call minutes a month, same-day support replies.','phone']};
-var A={rev:['Review requests',99,'reviews'],soc:['Social posts',349,'social'],rep:['Competitor report',49,'report']};
-var INC={web:[],ai:[],seo:['rep'],all:['rev','rep']};
-var s={ai:false,seo:false,phone:false},a={rev:false,soc:false,rep:false};
-function usd(n){return '$'+n.toLocaleString('en-US')}
-function draw(){var k=s.phone||(s.ai&&s.seo)?'all':s.ai?'ai':s.seo?'seo':'web',p=P[k],mo=p[2],li=[],q=[p[4]];
- Object.keys(a).forEach(function(x){if(!a[x])return;var inc=INC[k].indexOf(x)>=0;if(!inc)mo+=A[x][1];q.push(A[x][2]);li.push('<li><span>'+A[x][0]+'</span><span>'+(inc?'Included':'+ '+usd(A[x][1])+'/mo')+'</span></li>')});
- document.querySelectorAll('[data-o=pkg]').forEach(function(e){e.textContent=p[0]});
- document.querySelector('[data-o=setup]').textContent=usd(p[1]);document.querySelector('[data-o=mo]').textContent=usd(mo);document.querySelector('[data-o=scope]').textContent=p[3];
- var ul=document.querySelector('[data-o=adds]');ul.innerHTML=li.join('');ul.hidden=!li.length;
- document.querySelector('[data-o=go]').href='/get-started/?service='+q.join(',')}
-document.querySelectorAll('[data-k]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;s[k]=!s[k];b.classList.toggle('on',s[k]);b.setAttribute('aria-pressed',s[k]);draw()})});
-document.querySelectorAll('[data-a]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.a;a[k]=!a[k];b.classList.toggle('on',a[k]);b.setAttribute('aria-pressed',a[k]);draw()})});
-draw();
-})();</script>
 </body>
 </html>

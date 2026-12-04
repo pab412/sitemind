@@ -323,10 +323,6 @@ details summary::after{transition:transform var(--d-base) var(--e-out)}
 .sgi .sitem{border-top:0;padding-top:0}
 .sgi .sitem .nm{font-size:clamp(26px,2.6vw,34px)}
 
-/* pricing picker add-ons */
-.adl{list-style:none;margin:20px 0 0;padding:0}
-.adl li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid rgba(255,255,255,.08);font-size:15px}
-.adl li span:last-child{color:#c9b98f}
 
 /* legal */
 .legal .lrow{padding:24px 0;border-top:1px solid rgba(255,255,255,.08)}
@@ -507,12 +503,11 @@ a.swtile:hover img{transform:scale(1.03)}
 .prcl .t2{margin:18px 0 0;font-size:clamp(28px,3vw,40px);line-height:1.08}
 .prcov{grid-column:7/13;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;border-bottom:1px solid rgba(255,255,255,.08)}
 .prcov li{padding:18px 0;border-top:1px solid rgba(255,255,255,.08);color:#d6d3ce}
-.prcard{grid-column:7/13;position:sticky;top:104px;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:linear-gradient(#0e0e11,#0a0a0c);padding:clamp(28px,3vw,44px)}
 .prcalc{grid-column:1/10}
 .prcalc .t2{margin:0}
 .prcalcb{grid-column:10/13;margin:0;text-align:right}
 @media (max-width:900px){
-.prhead .label,.prhead p,.prnotes>div,.prcl,.prcov,.prcalc,.prcalcb,.prcard{grid-column:1/-1 !important}
+.prhead .label,.prhead p,.prnotes>div,.prcl,.prcov,.prcalc,.prcalcb{grid-column:1/-1 !important}
 .prow{grid-template-columns:1fr auto;grid-template-areas:"n p" "d d";gap:14px 20px;padding:26px 0}
 .prn{grid-area:n}.prp{grid-area:p}.prd{grid-area:d}
 .prc .amt{font-size:34px}
