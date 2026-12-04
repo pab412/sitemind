@@ -381,7 +381,7 @@ details summary::after{transition:transform var(--d-base) var(--e-out)}
 
 /* home: nav floats over the hero until you scroll */
 .home .nav{transition:background var(--d-base) var(--e-out),border-color var(--d-base) var(--e-out)}
-.home .nav:not(.scrolled){background:transparent;border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.home .nav:not(.scrolled){background:linear-gradient(180deg,rgba(7,7,8,.78),rgba(7,7,8,.35) 70%,rgba(7,7,8,0));background-origin:border-box;border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
 
 /* hero: the ribbon moves behind the wordmark */
 .hx-wrap{position:relative;min-height:max(680px,100svh);margin-top:-73px;display:flex;align-items:flex-end;overflow:hidden}
