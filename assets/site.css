@@ -211,25 +211,24 @@ details summary::after{transition:transform var(--d-base) var(--e-out)}
 /* ===== Services navigation and service pages (Nov 2026) ===== */
 [id]{scroll-margin-top:136px}
 .links{align-items:center}
-.dd{display:flex;position:relative}
+.dd{display:flex}
 .ddbtn{position:relative;display:inline-flex;align-items:center;gap:9px;background:none;border:0;margin:0;cursor:pointer;font:inherit;color:#a9a6a1;padding:26px 0}
 .ddbtn::before{content:"";position:absolute;left:0;right:0;bottom:20px;height:1px;background:#c9b98f;transform:scaleX(0);transform-origin:left;transition:transform var(--d-base) var(--e-out)}
 .ddbtn::after{content:"";width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform var(--d-base) var(--e-out)}
 .ddbtn:hover,.ddbtn.on,.ddbtn[aria-expanded=true]{color:#f4f2ee}
 .ddbtn:hover::before,.ddbtn.on::before,.ddbtn[aria-expanded=true]::before{transform:scaleX(1)}
 .ddbtn[aria-expanded=true]::after{transform:translateY(1px) rotate(-135deg)}
-/* the Services panel opens under its trigger: a solid dark surface whose list starts on the same edge as the word "Services" */
-.ddpanel{position:absolute;left:-22px;top:calc(100% - 8px);width:min(400px,calc(100vw - 40px));background:#0c0c0f;border:1px solid rgba(255,255,255,.1);border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
-.ddin{padding:18px 22px 16px;display:grid;grid-template-columns:1fr;row-gap:14px}
-.ddg>p{margin:0 0 2px;font-size:12px;color:#aaa59d}
+.ddpanel{position:absolute;left:0;right:0;top:100%;background:#0b0b0d;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 48px 96px rgba(0,0,0,.6)}
+.ddin{max-width:1360px;margin:0 auto;padding:30px clamp(20px,4vw,48px) 26px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:28px;row-gap:22px}
+.ddg>p{margin:0 0 6px;font-size:13px;color:#a8a39b}
 .links .ddpanel a{padding:0;color:#f4f2ee}
 .links .ddpanel a::after{content:none}
-.links .ddpanel .ddi{display:block;padding:7px 10px;margin:0 -10px;border-radius:6px}
+.links .ddpanel .ddi{display:block;padding:12px 14px;margin:0 -14px;border-radius:14px}
 .links .ddpanel .ddi:hover{background:rgba(255,255,255,.045);color:#f4f2ee}
-.ddi .nm{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;font-weight:400}
+.ddi .nm{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:16px;font-weight:400}
 .ddi .pr{font-size:13px;color:#c9b98f;white-space:nowrap}
-.ddi .ds{display:none}
-.ddfoot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+.ddi .ds{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:#a8a39b;font-weight:300}
+.ddfoot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08)}
 .links .ddpanel .ddl{font-size:14px;color:#d6d3ce;padding:4px 0;border-bottom:1px solid rgba(201,185,143,.5)}
 .links .ddpanel .ddl:hover{color:#c9b98f}
 .mo .ddpanel:not([hidden]){animation:mo-in var(--d-base) var(--e-out)}
